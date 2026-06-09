@@ -1,0 +1,51 @@
+/* ============================================================
+   Blaise Pascal — Typography
+   Display serif (Newsreader) · grotesque sans (Archivo) ·
+   instrument mono (Space Mono).
+   ============================================================ */
+
+:root {
+  /* Families */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans:    'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono:    'Space Mono', 'SFMono-Regular', Menlo, monospace;
+
+  /* Weights */
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semibold: 600;
+  --weight-bold:    700;
+
+  /* Type scale (px) — tuned large for 1280–1920 slides */
+  --text-2xs: 11px;
+  --text-xs:  13px;
+  --text-sm:  15px;
+  --text-base: 17px;
+  --text-md:  19px;
+  --text-lg:  24px;
+  --text-xl:  31px;
+  --text-2xl: 40px;
+  --text-3xl: 52px;
+  --text-4xl: 68px;
+  --text-5xl: 88px;
+  --text-6xl: 116px;
+
+  /* Line heights */
+  --leading-tight: 1.04;
+  --leading-snug:  1.18;
+  --leading-normal: 1.45;
+  --leading-relaxed: 1.6;
+
+  /* Tracking */
+  --tracking-tight:  -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide:   0.04em;
+  --tracking-caps:   0.16em;  /* eyebrow / departure-board labels */
+
+  /* Semantic roles */
+  --role-display-font: var(--font-display);
+  --role-display-weight: var(--weight-semibold);
+  --role-eyebrow-font: var(--font-mono);
+  --role-body-font: var(--font-sans);
+  --role-data-font: var(--font-mono);
+}

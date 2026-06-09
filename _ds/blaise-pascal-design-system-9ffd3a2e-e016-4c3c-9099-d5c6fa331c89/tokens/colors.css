@@ -1,0 +1,79 @@
+/* ============================================================
+   Blaise Pascal — Color
+   Vintage-aviation field notes: warm paper, ink, a vermillion
+   signal accent, a midnight-sky alt surface, runway amber.
+   ============================================================ */
+
+:root {
+  /* --- Paper (warm neutrals / surfaces) --- */
+  --c-paper-50:  #FBF8F1;
+  --c-paper-100: #F4EEE1;
+  --c-paper-150: #ECE4D3;
+  --c-paper-200: #E2D8C2;
+  --c-paper-300: #D2C5AA;
+
+  /* --- Ink (warm near-blacks / text) --- */
+  --c-ink-950: #161310;
+  --c-ink-900: #211D17;
+  --c-ink-700: #423B30;
+  --c-ink-500: #6F6553;
+  --c-ink-400: #8C8170;
+
+  /* --- Vermillion (primary signal accent) --- */
+  --c-vermillion-700: #8C2E1A;
+  --c-vermillion-600: #A6371F;
+  --c-vermillion-500: #C8472E;
+  --c-vermillion-400: #DD5C40;
+  --c-vermillion-100: #F3D8CE;
+
+  /* --- Sky (aviation midnight / horizon) --- */
+  --c-sky-900: #14283A;
+  --c-sky-700: #284A62;
+  --c-sky-500: #5E86A3;
+  --c-sky-300: #A9C5D5;
+  --c-sky-100: #DCE8EF;
+
+  /* --- Amber (runway light / sunrise) --- */
+  --c-amber-600: #C9842B;
+  --c-amber-500: #E0A23F;
+  --c-amber-300: #F0C97C;
+
+  /* --- Functional --- */
+  --c-success: #4E7B4C;
+  --c-warning: #C9842B;
+  --c-danger:  #B23A28;
+
+  /* ========== SEMANTIC ALIASES ========== */
+
+  /* Surfaces */
+  --surface-page:    var(--c-paper-100);
+  --surface-raised:  var(--c-paper-50);
+  --surface-sunken:  var(--c-paper-150);
+  --surface-alt:     var(--c-paper-200);
+  --surface-inverse: var(--c-ink-950);
+  --surface-night:   var(--c-sky-900);
+
+  /* Text */
+  --text-strong:  var(--c-ink-950);
+  --text-body:    var(--c-ink-700);
+  --text-muted:   var(--c-ink-500);
+  --text-faint:   var(--c-ink-400);
+  --text-inverse: var(--c-paper-50);
+  --text-accent:  var(--c-vermillion-600);
+
+  /* Accent */
+  --accent:          var(--c-vermillion-500);
+  --accent-hover:    var(--c-vermillion-600);
+  --accent-press:    var(--c-vermillion-700);
+  --accent-contrast: var(--c-paper-50);
+  --accent-tint:     var(--c-vermillion-100);
+
+  /* Borders / rules */
+  --border-subtle: var(--c-paper-200);
+  --border-rule:   var(--c-paper-300);
+  --border-strong: var(--c-ink-900);
+  --border-accent: var(--c-vermillion-500);
+
+  /* Focus */
+  --focus-ring: var(--c-sky-700);
+}

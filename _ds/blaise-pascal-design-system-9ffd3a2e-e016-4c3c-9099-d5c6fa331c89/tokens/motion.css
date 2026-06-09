@@ -1,0 +1,24 @@
+/* ============================================================
+   Blaise Pascal — Motion
+   Calm, grounded. Eases like an aircraft settling on a glide
+   path: confident in, gentle out. No bounce.
+   ============================================================ */
+
+:root {
+  --dur-fast:   120ms; /* @kind other */
+  --dur-base:   200ms; /* @kind other */
+  --dur-slow:   360ms; /* @kind other */
+  --dur-glide:  640ms; /* @kind other */
+
+  --ease-standard: cubic-bezier(0.2, 0.6, 0.2, 1); /* @kind other */
+  --ease-out:      cubic-bezier(0.16, 0.84, 0.36, 1); /* @kind other */
+  --ease-in:       cubic-bezier(0.5, 0, 0.84, 0.3); /* @kind other */
+  --ease-glide:    cubic-bezier(0.33, 0, 0.1, 1); /* @kind other */
+
+  /* Default interactive transition */
+  --transition-ui: color var(--dur-fast) var(--ease-standard),
+                   background-color var(--dur-fast) var(--ease-standard),
+                   border-color var(--dur-fast) var(--ease-standard),
+                   transform var(--dur-fast) var(--ease-standard),
+                   box-shadow var(--dur-base) var(--ease-standard);
+}

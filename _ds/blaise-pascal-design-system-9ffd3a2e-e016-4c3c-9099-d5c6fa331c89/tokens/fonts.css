@@ -1,0 +1,15 @@
+/* ============================================================
+   Blaise Pascal — Webfonts
+   ------------------------------------------------------------
+   SUBSTITUTION NOTE: This is a from-scratch brand with no
+   supplied typefaces. We use Google Fonts as the shipped
+   webfonts. Swap these for licensed faces later if desired.
+
+   - Newsreader  → editorial display serif (headlines, quotes)
+   - Archivo     → grotesque sans (UI, labels, departure-board
+                   feel; pairs with the aviation theme)
+   - Space Mono  → instrument / split-timer monospace (data,
+                   coordinates, pace, altitude readouts)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
